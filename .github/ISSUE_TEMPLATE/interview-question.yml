@@ -1,0 +1,49 @@
+name: Interview Question
+description: 미해결 개념·심화 질문·누적 복습
+title: "[Q][분야] "
+labels: ["type:question"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 분야
+      options:
+        - java
+        - spring
+        - ds
+        - db
+        - os
+        - network
+        - architecture
+        - security
+        - distributed
+    validations:
+      required: true
+  - type: input
+    id: week
+    attributes:
+      label: 관련 주차
+      placeholder: W09
+  - type: textarea
+    id: question
+    attributes:
+      label: 질문
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 현재 이해와 막힌 부분
+      value: |
+        - 지금까지의 답변:
+        - 설명하지 못한 부분:
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 확인한 근거
+      value: |
+        - 공식 문서·교재:
+    validations:
+      required: false

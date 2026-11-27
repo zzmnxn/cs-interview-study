@@ -1,0 +1,75 @@
+name: Weekly Study
+description: 주차별 일정·제출·면접 진행
+title: "[Wxx][STUDY] "
+labels: ["type:study"]
+body:
+  - type: textarea
+    id: goals
+    attributes:
+      label: 이번 주 목표
+      value: |
+        - 
+    validations:
+      required: true
+  - type: textarea
+    id: core
+    attributes:
+      label: 필수 학습
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: 공통 면접 질문
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: textarea
+    id: schedule
+    attributes:
+      label: 일정
+      value: |
+        - PR 제출:
+        - PR 리뷰:
+        - 면접 모임:
+    validations:
+      required: false
+  - type: textarea
+    id: status
+    attributes:
+      label: 제출 현황
+      value: |
+        | 멤버 | PR | 상태 |
+        |---|---|---|
+        | member-a | - | 미제출 |
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: 추가 면접 질문은 이 Issue의 댓글에 등록합니다.
+  - type: textarea
+    id: result
+    attributes:
+      label: 모임 결과
+      value: |
+        - 주요 질문:
+        - 공통으로 어려웠던 개념:
+        - 복습 Question Issue:
+    validations:
+      required: false
+  - type: textarea
+    id: close
+    attributes:
+      label: 종료 체크
+      value: |
+        - [ ] 제출 현황 확인
+        - [ ] 모의면접 완료
+        - [ ] 리뷰·오류 보완 확인
+        - [ ] 복습 질문 정리
+    validations:
+      required: false

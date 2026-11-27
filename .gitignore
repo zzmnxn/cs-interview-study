@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+build/
+out/
+target/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
+application-local.*
