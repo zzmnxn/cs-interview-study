@@ -1,32 +1,75 @@
 name: Weekly Study
-description: 주차별 일정·제출·면접 진행
+description: 8주 CS 스터디 주차별 학습·과제 분석·면접
 title: "[Wxx][STUDY] "
 labels: ["type:study"]
 body:
+  - type: dropdown
+    id: week
+    attributes:
+      label: 주차
+      options:
+        - W01 — 컴퓨터구조
+        - W02 — 운영체제 I
+        - W03 — 운영체제 II
+        - W04 — 데이터베이스 I
+        - W05 — 데이터베이스 II
+        - W06 — 네트워크 I
+        - W07 — 네트워크 II
+        - W08 — 정보보안 및 종합면접
+    validations:
+      required: true
   - type: textarea
     id: goals
     attributes:
       label: 이번 주 목표
+      description: curriculum/CS-Wxx-*.md에 있는 해당 주차 링크 및 목표
       value: |
-        - 
+        - 커리큘럼 링크:
+        - 목표:
     validations:
       required: true
   - type: textarea
     id: core
     attributes:
-      label: 필수 학습
+      label: 필수 학습 (Core · 전원)
       value: |
-        - [ ] 
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 개인 심화 주제 (Extra · 5명)
+      value: |
+        | 멤버 | 담당 주제 |
+        |---|---|
+        | A | |
+        | B | |
+        | C | |
+        | D | |
+        | E | |
+    validations:
+      required: true
+  - type: textarea
+    id: assignment
+    attributes:
+      label: 학교 과제 분석 및 산출물
+      value: |
+        - 분석 대상/대체 실습:
+        - 관련 CS 개념:
+        - 검증 또는 개선 방향:
+        - 산출물:
     validations:
       required: true
   - type: textarea
     id: questions
     attributes:
       label: 공통 면접 질문
+      description: WeareSoft 중심, gyoogle 보완. 질문과 출처를 기록합니다.
       value: |
-        1. 
-        2. 
-        3. 
+        1.
+        2.
+        3.
     validations:
       required: true
   - type: textarea
@@ -36,7 +79,7 @@ body:
       value: |
         - PR 제출:
         - PR 리뷰:
-        - 면접 모임:
+        - 면접 모임 (90분):
     validations:
       required: false
   - type: textarea
@@ -44,21 +87,25 @@ body:
     attributes:
       label: 제출 현황
       value: |
-        | 멤버 | PR | 상태 |
-        |---|---|---|
-        | member-a | - | 미제출 |
+        | 멤버 | PR | 리뷰어 | 상태 |
+        |---|---|---|---|
+        | A | | | 미제출 |
+        | B | | | 미제출 |
+        | C | | | 미제출 |
+        | D | | | 미제출 |
+        | E | | | 미제출 |
     validations:
       required: false
   - type: markdown
     attributes:
-      value: 추가 면접 질문은 이 Issue의 댓글에 등록합니다.
+      value: 추가 면접 질문은 이 Issue의 댓글에 등록합니다. W04–W05에는 필요한 사람만 네트워크 예습을 진행합니다.
   - type: textarea
     id: result
     attributes:
       label: 모임 결과
       value: |
-        - 주요 질문:
-        - 공통으로 어려웠던 개념:
+        - 주요 질문 및 공통 약점:
+        - 심화 토론·과제 분석 결과:
         - 복습 Question Issue:
     validations:
       required: false
@@ -67,6 +114,7 @@ body:
     attributes:
       label: 종료 체크
       value: |
+        - [ ] Core 학습·Extra 분담·과제 산출물 확인
         - [ ] 제출 현황 확인
         - [ ] 모의면접 완료
         - [ ] 리뷰·오류 보완 확인
