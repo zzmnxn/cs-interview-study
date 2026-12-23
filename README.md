@@ -2,7 +2,7 @@
 
 컴퓨터공학 전공생 5명이 8주 동안 CS 기본 지식을 복습하고, 대학 과제·프로젝트를 근거로 동작 원리와 기술 선택을 심화 분석하는 취업 준비 스터디입니다. 금융 IT·통신사 SW를 포함한 신입 소프트웨어 직무 전반의 면접을 대비합니다.
 
-- Java/Spring, 자료구조·알고리즘 코딩테스트 준비, 소프트웨어공학은 개인 학습으로 분리합니다.
+- CS 기술면접과 학교 과제 분석에 집중합니다. 코딩테스트 준비는 개인 학습으로 진행합니다.
 - 전원이 필수(Core) 개념을 학습하고, 5명은 심화(Extra) 주제를 하나씩 분담합니다.
 - 대표 질문은 [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview)와 [gyoogle](https://github.com/gyoogle/tech-interview-for-developer)에서 선별·재구성하며 기업 기출과 혼동하지 않습니다.
 
@@ -36,18 +36,17 @@ flowchart LR
 ```
 
 - 각 주차별 Markdown 문서에서 필수·심화 범위와 대표 질문·자료를 확인합니다.
-- 기존 [CONTRIBUTING.md](CONTRIBUTING.md)의 주간 진행, PR 리뷰, Question Issue, 90분 모의면접 규칙을 유지합니다. 5명 기준 역할과 과제 분석 방법은 새 [커리큘럼 개요](curriculum/CS-8-WEEKS.md)를 따릅니다.
+- [운영 규칙](CONTRIBUTING.md)에 따라 주간 학습, PR 리뷰, 90분 모의면접, 누적 복습을 진행합니다. 5인 역할 및 과제 분석 방법은 [커리큘럼 개요](curriculum/CS-8-WEEKS.md)를 참고합니다.
 - 채용 전형·코딩테스트·면접이 생기면 스터디보다 우선합니다.
 
 ## 폴더 구조
 
 | 경로 | 용도 |
 |---|---|
-| `curriculum/CS-Wxx-*.md` | 현행 8주 주차별 학습 기준 |
+| `curriculum/CS-Wxx-*.md` | 8주 주차별 학습 기준 |
 | [curriculum/CS-8-WEEKS.md](curriculum/CS-8-WEEKS.md) | 개요, 브릿지, 선정 기준·출처 |
-| `curriculum/Wxx-*.md` | 기존 20주 커리큘럼(이전 버전 참고용, 현행 범위 아님) |
 | `notes/{github-id}/Wxx.md` | 개인별 학습 기록 ([템플릿](notes/TEMPLATE.md)) |
 | `practice/{github-id}/` | 허용된 소규모 검증/실습 |
-| [RESOURCES.md](RESOURCES.md) | 기존 공통 참고 자료(현행 주차별 링크는 새 문서 우선) |
+| [RESOURCES.md](RESOURCES.md) | 공통 참고 자료 및 면접 질문집 |
 
 일정 및 질문은 Issues, 제출·리뷰는 PR, 진도는 Milestones로 관리합니다. 학교 과제는 공개 가능한 요약·자신의 코드만 사용하며 비공개 코드나 개인정보를 올리지 않습니다.
