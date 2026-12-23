@@ -1,11 +1,18 @@
 # 참고자료
 
-## 공식 문서
+주차별 필수·심화 개념과 참고 자료는 [8주 커리큘럼](curriculum/CS-8-WEEKS.md)에서 확인합니다.
 
-- Java: <https://docs.oracle.com/en/java/> · <https://dev.java/learn/>
-- Spring Framework: <https://docs.spring.io/spring-framework/reference/>
-- Spring Boot: <https://docs.spring.io/spring-boot/>
-- Spring Data JPA: <https://docs.spring.io/spring-data/jpa/reference/>
+## CS 면접 질문집
+
+- [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview): 대표 질문 선정 기준
+- [gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer): 개념 복습·보완 질문
+
+공개 질문집과 기업 면접 후기는 구분하여 기록합니다.
+
+## 교재 및 공식 문서
+
+- 운영체제: [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+- 컴퓨터구조: [gyoogle Computer Science](https://github.com/gyoogle/tech-interview-for-developer#computer-science)
 - MySQL: <https://dev.mysql.com/doc/>
 - PostgreSQL: <https://www.postgresql.org/docs/>
 - MDN HTTP: <https://developer.mozilla.org/ko/docs/Web/HTTP>
